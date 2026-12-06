@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beef Pho</title>
+<meta name="description" content="Tayler's homemade beef pho: a six-hour oxtail and neck bone broth with charred onion, ginger and toasted spices.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Beef Pho",
+  "author": {"@type": "Person", "name": "Tayler Hanley"},
+  "description": "Homemade beef pho: a six-hour oxtail and beef neck bone broth with charred onion and ginger, toasted pho spices, and all the toppings.",
+  "image": ["pho.jpg"],
+  "recipeCategory": "Soup",
+  "recipeCuisine": "Vietnamese",
+  "keywords": "pho, beef pho, oxtail, broth, noodle soup",
+  "cookTime": "PT6H",
+  "totalTime": "PT6H30M",
+  "recipeIngredient": [
+    "Oxtail",
+    "Beef neck bones",
+    "Yellow onion",
+    "Ginger",
+    "Shallots",
+    "Green onion",
+    "Pho spices packet",
+    "Fish sauce",
+    "MSG",
+    "Sugar or rock sugar",
+    "Better Than Bouillon",
+    "Noodles",
+    "Beef slices or brisket",
+    "Cilantro",
+    "Jalapeño",
+    "Onion",
+    "Green onion (for topping)",
+    "Thai basil",
+    "Lime",
+    "Sriracha",
+    "Hoisin"
+  ],
+  "recipeInstructions": [
+    {"@type": "HowToStep", "name": "Parboil the bones", "text": "Parboil the bones for 5 to 10 minutes, then drain and rinse them. Clean the pot with water only."},
+    {"@type": "HowToStep", "name": "Start the broth", "text": "Place the bones back in the pot and fill to 6 quarts. Bring to a boil, then reduce the heat to a constant simmer."},
+    {"@type": "HowToStep", "name": "Char the aromatics", "text": "Meanwhile, slice the onion and ginger in half and char them under the broiler or in a pan. Once the pot is simmering, add them along with stalks of green onion."},
+    {"@type": "HowToStep", "name": "Season", "text": "Add about 2 to 3 tablespoons of fish sauce, 1 to 2 tablespoons of sugar (or some rock sugar), and some MSG."},
+    {"@type": "HowToStep", "name": "Simmer and skim", "text": "While the pot simmers, skim the foam off every 30 minutes or so. Don't disturb the pot when skimming, and don't stir. If a lot evaporates, add water back to fill to 6 quarts, but only once or the broth will get too watery."},
+    {"@type": "HowToStep", "name": "Add the spices", "text": "Around hour 5, toast the spices in a dry pan to open up the aromatics, then put them in a bag. Remove the onion and ginger from the pot and add the spice bag for 1 hour."},
+    {"@type": "HowToStep", "name": "Remove bones and spices", "text": "At hour 6, remove the spice bag and the bones. Save the oxtail for extra meat in the pho bowls if you like."},
+    {"@type": "HowToStep", "name": "Final seasoning", "text": "Once the bones are out, add more fish sauce, MSG, and Better Than Bouillon to taste."},
+    {"@type": "HowToStep", "name": "Strain", "text": "Once it's seasoned enough, ladle the broth through a mesh strainer into another pot to remove all impurities. The broth is done!"},
+    {"@type": "HowToStep", "name": "Assemble", "text": "Cook the noodles and assemble the bowls with beef and your toppings."}
+  ]
+}
+</script>
+<style>
+/* VOICE: warm, homey, a family recipe card
+   IDEA: a kitchen recipe card propped by the stove
+   PICTURE: Tayler's own bowl of pho
+   COLOUR+TYPE: broth amber, herb green, lime accent; Fraunces + Nunito Sans
+   LAYOUT: photo + title, ingredients, then big numbered steps */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito+Sans:wght@400;700&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#fbf4ea,#1c140d);--card:light-dark(#fffdf9,#2a1e14);--ink:light-dark(#2b1d12,#f4e8da);--soft:light-dark(#7a5c45,#c9ad92);--broth:light-dark(#b5651d,#e59a52);--herb:light-dark(#2f6b3a,#7cc48a);--line:light-dark(#ead9c4,#3d2d1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Nunito Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(20px,4vw,48px) max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;box-shadow:0 18px 40px -18px rgba(60,30,10,.5)}
+h1{font-size:clamp(40px,7vw,64px);color:var(--broth)}
+.lede{color:var(--soft);margin:14px 0 22px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;white-space:nowrap}
+.facts b{color:var(--herb)}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero img{aspect-ratio:1}}
+</style>
+<header class="wrap hero">
+  <img src="pho.jpg" alt="A bowl of beef pho with rare beef slices, rice noodles, jalapeño, cilantro and green onion">
+  <div>
+    <h1>Beef Pho</h1>
+    <p class="lede">A six-hour oxtail and neck bone broth with charred onion and ginger, toasted pho spices, and all the toppings.</p>
+    <ul class="facts">
+      <li><b>Simmer</b> 6 hours</li>
+      <li><b>Pot</b> 6 quarts</li>
+      <li><b>Cuisine</b> Vietnamese</li>
+    </ul>
+  </div>
+</header>
+
+<style>
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+h2{font-size:28px;margin-bottom:12px}
+.box h3{font-size:14px;color:var(--soft);margin:16px 0 6px;font-weight:700}
+.box ul{margin:0;padding-left:20px}
+.box li{padding:2px 0}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+</style>
+<section class="wrap" aria-labelledby="ing">
+  <h2 id="ing">Ingredients</h2>
+  <div class="cols">
+    <div class="box">
+      <h3>Broth</h3>
+      <ul>
+        <li>Oxtail</li><li>Beef neck bones</li><li>Yellow onion</li><li>Ginger</li><li>Shallots</li><li>Green onion</li><li>Pho spices packet</li><li>Fish sauce</li><li>MSG</li><li>Sugar or rock sugar</li><li>Better Than Bouillon</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Bowls and toppings</h3>
+      <ul>
+        <li>Noodles</li><li>Beef slices or brisket</li><li>Cilantro</li><li>Jalapeño</li><li>Onion</li><li>Green onion</li><li>Thai basil</li><li>Lime</li><li>Sriracha</li><li>Hoisin</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:14px}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+ol.steps li::before{content:counter(s);font:600 26px/1 Fraunces,Georgia,serif;color:var(--bg);background:var(--broth);width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+ol.steps strong{display:block;color:var(--herb)}
+footer{color:var(--soft);font-size:14px;text-align:center}
+</style>
+<section class="wrap" aria-labelledby="dir">
+  <h2 id="dir">Directions</h2>
+  <ol class="steps">
+    <li><div><strong>Parboil the bones</strong>Parboil the bones for 5 to 10 minutes, then drain and rinse them. Clean the pot with water only.</div></li>
+    <li><div><strong>Start the broth</strong>Place the bones back in the pot and fill to 6 quarts. Bring to a boil, then reduce the heat to a constant simmer.</div></li>
+    <li><div><strong>Char the aromatics</strong>Meanwhile, slice the onion and ginger in half and char them under the broiler or in a pan. Once the pot is simmering, add them along with stalks of green onion.</div></li>
+    <li><div><strong>Season</strong>Add about 2 to 3 tablespoons of fish sauce, 1 to 2 tablespoons of sugar (or some rock sugar), and some MSG.</div></li>
+    <li><div><strong>Simmer and skim</strong>While the pot simmers, skim the foam off every 30 minutes or so. Don't disturb the pot when skimming, and don't stir. If a lot evaporates, add water back to fill to 6 quarts, but only once or the broth will get too watery.</div></li>
+    <li><div><strong>Add the spices</strong>Around hour 5, toast the spices in a dry pan to open up the aromatics, then put them in a bag. Remove the onion and ginger from the pot and add the spice bag for 1 hour.</div></li>
+    <li><div><strong>Remove bones and spices</strong>At hour 6, remove the spice bag and the bones. Save the oxtail for extra meat in the pho bowls if you like.</div></li>
+    <li><div><strong>Final seasoning</strong>Once the bones are out, add more fish sauce, MSG, and Better Than Bouillon to taste.</div></li>
+    <li><div><strong>Strain</strong>Once it's seasoned enough, ladle the broth through a mesh strainer into another pot to remove all impurities. The broth is done!</div></li>
+    <li><div><strong>Assemble</strong>Cook the noodles and assemble the bowls with beef and your toppings.</div></li>
+  </ol>
+</section>
+<footer class="wrap">Tayler's recipe</footer>
+</body>
+</html>
