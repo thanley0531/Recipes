@@ -1,6 +1,99 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tayler's Recipes</title>
-<style>body{margin:0;background:#fbf4ea;color:#2b1d12;font:18px/1.6 system-ui,sans-serif}main{max-width:640px;margin:0 auto;padding:40px 20px}h1{color:#b5651d}a{color:#2f6b3a;font-weight:700}li{padding:6px 0}</style></head>
-<body><main><h1>Tayler's Recipes</h1><ul>
-<li><a href="pho/">Beef Pho</a></li>
-</ul></main></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tayler's Recipes</title>
+<style>
+/* VOICE: warm, homey family recipe box
+   IDEA: a recipe card propped up by the stove
+   PICTURE: Tayler's own photo of the dish
+   COLOUR+TYPE: broth amber, herb green; Fraunces + Nunito Sans
+   LAYOUT: photo + title, ingredients, then big numbered steps */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito+Sans:wght@400;700&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#fbf4ea,#1c140d);--card:light-dark(#fffdf9,#2a1e14);--ink:light-dark(#2b1d12,#f4e8da);--soft:light-dark(#7a5c45,#c9ad92);--broth:light-dark(#b5651d,#e59a52);--herb:light-dark(#2f6b3a,#7cc48a);--line:light-dark(#ead9c4,#3d2d1f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Nunito Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+a{color:var(--herb)}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(20px,4vw,44px) max(5vw,16px)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+h1{font-size:clamp(38px,7vw,60px);color:var(--broth)}
+.sub{color:var(--soft);margin:8px 0 20px}
+input{width:100%;font:inherit;font-size:17px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+input:focus{outline:3px solid var(--herb);outline-offset:1px}
+.grid{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+.grid a{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.grid img,.ph{display:block;width:100%;aspect-ratio:1;object-fit:cover;background:linear-gradient(135deg,var(--line),var(--bg))}
+.grid span:not(.ph){padding:10px 12px;font-weight:700;line-height:1.3}
+.none{color:var(--soft);display:none}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Tayler's Recipes</h1>
+  <p class="sub">50 recipes</p>
+  <input id="q" type="search" placeholder="Search recipes" aria-label="Search recipes" autocomplete="off">
+  <ul class="grid" id="list">
+<li><a href="avgolemono-greek-lemon-chicken-soup/"><img src="avgolemono-greek-lemon-chicken-soup/photo.jpg" alt="" loading="lazy"><span>Avgolemono — Greek Lemon Chicken Soup</span></a></li>
+<li><a href="beef-and-broccoli/"><img src="beef-and-broccoli/photo.jpg" alt="" loading="lazy"><span>Beef and Broccoli</span></a></li>
+<li><a href="pho/"><img src="pho/photo.jpg" alt="" loading="lazy"><span>Beef Pho</span></a></li>
+<li><a href="bees-knees-milk-punch/"><span class="ph" aria-hidden="true"></span><span>Bees Knees Milk Punch</span></a></li>
+<li><a href="chicken-and-green-beans/"><img src="chicken-and-green-beans/photo.jpg" alt="" loading="lazy"><span>Chicken and Green Beans</span></a></li>
+<li><a href="chicken-enchiladas-jen/"><span class="ph" aria-hidden="true"></span><span>Chicken Enchiladas (Jen)</span></a></li>
+<li><a href="chocolate-fudge/"><span class="ph" aria-hidden="true"></span><span>Chocolate Fudge</span></a></li>
+<li><a href="cioppino/"><img src="cioppino/photo.jpg" alt="" loading="lazy"><span>Cioppino</span></a></li>
+<li><a href="clementine-smash/"><span class="ph" aria-hidden="true"></span><span>Clementine Smash</span></a></li>
+<li><a href="crazy-good-street-corn-chicken-tacos/"><img src="crazy-good-street-corn-chicken-tacos/photo.jpg" alt="" loading="lazy"><span>Crazy Good Street Corn Chicken Tacos</span></a></li>
+<li><a href="creamy-beef-and-shells/"><img src="creamy-beef-and-shells/photo.jpg" alt="" loading="lazy"><span>Creamy Beef and Shells</span></a></li>
+<li><a href="creamy-lemon-chicken-piccata/"><img src="creamy-lemon-chicken-piccata/photo.jpg" alt="" loading="lazy"><span>Creamy Lemon Chicken Piccata</span></a></li>
+<li><a href="creamy-tuscan-chicken-pasta/"><img src="creamy-tuscan-chicken-pasta/photo.jpg" alt="" loading="lazy"><span>Creamy Tuscan Chicken Pasta</span></a></li>
+<li><a href="easy-asian-cucumber-salad/"><img src="easy-asian-cucumber-salad/photo.jpg" alt="" loading="lazy"><span>Easy Asian Cucumber Salad</span></a></li>
+<li><a href="easy-better-than-takeout-chicken-fried-rice/"><img src="easy-better-than-takeout-chicken-fried-rice/photo.jpg" alt="" loading="lazy"><span>Easy Better-Than-Takeout Chicken Fried Rice</span></a></li>
+<li><a href="easy-fish-tacos/"><img src="easy-fish-tacos/photo.jpg" alt="" loading="lazy"><span>Easy Fish Tacos</span></a></li>
+<li><a href="easy-homemade-blueberry-sauce/"><img src="easy-homemade-blueberry-sauce/photo.jpg" alt="" loading="lazy"><span>Easy Homemade Blueberry Sauce</span></a></li>
+<li><a href="easy-traditional-red-sangria/"><img src="easy-traditional-red-sangria/photo.jpg" alt="" loading="lazy"><span>Easy Traditional Red Sangria</span></a></li>
+<li><a href="fluffiest-blueberry-pancakes/"><img src="fluffiest-blueberry-pancakes/photo.jpg" alt="" loading="lazy"><span>Fluffiest Blueberry Pancakes</span></a></li>
+<li><a href="fruity-pebbles-squares/"><img src="fruity-pebbles-squares/photo.jpg" alt="" loading="lazy"><span>Fruity Pebbles Squares</span></a></li>
+<li><a href="grannys-buckeyes/"><img src="grannys-buckeyes/photo.jpg" alt="" loading="lazy"><span>Granny&#x27;s Buckeyes</span></a></li>
+<li><a href="greek-lemon-chicken/"><img src="greek-lemon-chicken/photo.jpg" alt="" loading="lazy"><span>Greek Lemon Chicken</span></a></li>
+<li><a href="greek-orzo-with-lemon-and-herbs/"><img src="greek-orzo-with-lemon-and-herbs/photo.jpg" alt="" loading="lazy"><span>Greek Orzo with Lemon and Herbs Recipe</span></a></li>
+<li><a href="guinness-irish-beef-stew/"><img src="guinness-irish-beef-stew/photo.jpg" alt="" loading="lazy"><span>Guinness Irish Beef Stew</span></a></li>
+<li><a href="homemade-chicken-fettuccine-alfredo/"><img src="homemade-chicken-fettuccine-alfredo/photo.jpg" alt="" loading="lazy"><span>Homemade Chicken Fettuccine Alfredo</span></a></li>
+<li><a href="homemade-gravlax-and-mustard-sauce/"><img src="homemade-gravlax-and-mustard-sauce/photo.jpg" alt="" loading="lazy"><span>Homemade Gravlax and mustard sauce</span></a></li>
+<li><a href="jerrys-poke/"><img src="jerrys-poke/photo.jpg" alt="" loading="lazy"><span>Jerry&#x27;s Poke</span></a></li>
+<li><a href="mexican-street-corn-white-chicken-chili/"><img src="mexican-street-corn-white-chicken-chili/photo.jpg" alt="" loading="lazy"><span>Mexican Street Corn White Chicken Chili</span></a></li>
+<li><a href="moms-holiday-cranberry-mold-pink-stuff/"><img src="moms-holiday-cranberry-mold-pink-stuff/photo.jpg" alt="" loading="lazy"><span>Mom&#x27;s Holiday Cranberry Mold (PINK STUFF)</span></a></li>
+<li><a href="moscow-mule/"><span class="ph" aria-hidden="true"></span><span>Moscow Mule</span></a></li>
+<li><a href="olive-juice-for-dirty-martinis/"><span class="ph" aria-hidden="true"></span><span>Olive Juice for Dirty Martinis</span></a></li>
+<li><a href="one-pot-creamy-tomato-tortellini-soup/"><img src="one-pot-creamy-tomato-tortellini-soup/photo.jpg" alt="" loading="lazy"><span>One-Pot Creamy Tomato Tortellini Soup</span></a></li>
+<li><a href="papaws-cheesecake-no-bake/"><img src="papaws-cheesecake-no-bake/photo.jpg" alt="" loading="lazy"><span>Papaw&#x27;s Cheesecake (NO BAKE!)</span></a></li>
+<li><a href="peanut-butter-fudge/"><span class="ph" aria-hidden="true"></span><span>Peanut Butter Fudge</span></a></li>
+<li><a href="penne-alla-vodka/"><img src="penne-alla-vodka/photo.jpg" alt="" loading="lazy"><span>Penne Alla Vodka</span></a></li>
+<li><a href="pistachio-salad-green-stuff/"><img src="pistachio-salad-green-stuff/photo.jpg" alt="" loading="lazy"><span>Pistachio Salad &quot;Green Stuff&quot;</span></a></li>
+<li><a href="salmon-pesto-pasta/"><img src="salmon-pesto-pasta/photo.jpg" alt="" loading="lazy"><span>Salmon Pesto Pasta</span></a></li>
+<li><a href="shrimp-scampi/"><img src="shrimp-scampi/photo.jpg" alt="" loading="lazy"><span>Shrimp Scampi</span></a></li>
+<li><a href="slow-cooker-beef-stroganoff/"><img src="slow-cooker-beef-stroganoff/photo.jpg" alt="" loading="lazy"><span>Slow Cooker Beef Stroganoff</span></a></li>
+<li><a href="slow-cooker-cheesy-chicken-taquitos/"><img src="slow-cooker-cheesy-chicken-taquitos/photo.jpg" alt="" loading="lazy"><span>Slow Cooker Cheesy Chicken Taquitos Recipe</span></a></li>
+<li><a href="smoked-apple-milk-punch/"><span class="ph" aria-hidden="true"></span><span>Smoked Apple Milk Punch</span></a></li>
+<li><a href="spicy-salmon-bowls/"><img src="spicy-salmon-bowls/photo.jpg" alt="" loading="lazy"><span>Spicy Salmon Bowls</span></a></li>
+<li><a href="strawberry-smash/"><span class="ph" aria-hidden="true"></span><span>Strawberry Smash</span></a></li>
+<li><a href="sweet-potato-casserole/"><img src="sweet-potato-casserole/photo.jpg" alt="" loading="lazy"><span>Sweet Potato Casserole</span></a></li>
+<li><a href="tiktok-parmesan-crusted-roasted-potatoes/"><img src="tiktok-parmesan-crusted-roasted-potatoes/photo.jpg" alt="" loading="lazy"><span>TikTok Parmesan-Crusted Roasted Potatoes</span></a></li>
+<li><a href="tzatziki-sauce/"><span class="ph" aria-hidden="true"></span><span>Tzatziki Sauce</span></a></li>
+<li><a href="udon-soup/"><img src="udon-soup/photo.jpg" alt="" loading="lazy"><span>Udon Soup</span></a></li>
+<li><a href="vodka-martini/"><span class="ph" aria-hidden="true"></span><span>Vodka Martini</span></a></li>
+<li><a href="yaki-udon/"><img src="yaki-udon/photo.jpg" alt="" loading="lazy"><span>Yaki Udon</span></a></li>
+<li><a href="zucchini-bread/"><img src="zucchini-bread/photo.jpg" alt="" loading="lazy"><span>Zucchini Bread</span></a></li>
+  </ul>
+  <p class="none" id="none">No recipes match.</p>
+</main>
+<script>
+{const q=document.getElementById('q'),items=[...document.querySelectorAll('#list li')],none=document.getElementById('none');
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;for(const li of items){const s=li.textContent.toLowerCase().includes(v);li.hidden=!s;n+=s}none.style.display=n?'none':'block'});}
+</script>
+</body>
+</html>

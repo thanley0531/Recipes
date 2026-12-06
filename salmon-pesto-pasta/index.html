@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salmon Pesto Pasta</title>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salmon Pesto Pasta",
+  "author": {
+    "@type": "Person",
+    "name": "Tayler Hanley"
+  },
+  "recipeIngredient": [
+    "8 ounces uncooked pasta",
+    "1 pound fresh salmon",
+    "Salt & pepper (to taste)",
+    "1/4 teaspoon garlic powder",
+    "Flour (for dredging)",
+    "1 tablespoon olive oil",
+    "1 tablespoon butter",
+    "1/3 cup chicken broth or dry white wine",
+    "1/3 cup pesto ((click for my recipe or use your fav jarred variety))",
+    "1/4 cup heavy/whipping cream",
+    "1/2 teaspoon lemon juice (see note)",
+    "Freshly grated parmesan cheese (optional)"
+  ],
+  "image": [
+    "https://thanley0531.github.io/Recipes/salmon-pesto-pasta/photo.jpg"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "text": "Boil a salted pot of water for your pasta and cook it al dente according to package directions."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Sprinkle the salmon with the garlic powder and some salt & pepper. Coat it in flour on all sides."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "In a skillet, heat the oil and butter over medium-high heat. Cook the salmon for about 3 minutes/side until lightly golden."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Take the pan off the heat. Remove the salmon to a plate and set aside. Pour the fat out of the skillet, but leave the nice browned bits that are stuck on the bottom of the pan (don't wipe the pan out)."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add the chicken broth and pesto and return the pan to the burner. Cook for about 30 seconds while scraping up the brown bits from the bottom of the pan."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Add in the cream and lemon juice and let the sauce bubble for about a minute. Add the salmon back in and break it into pieces with your spoon. Reduce the heat and let it gently cook for another 3-5 minutes or so until the salmon is cooked through and the sauce thickens up a bit more."
+    },
+    {
+      "@type": "HowToStep",
+      "text": "Drain the pasta and toss it with the sauce. Serve immediately with freshly grated parmesan cheese if desired."
+    }
+  ],
+  "recipeYield": "4",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "totalTime": "PT30M"
+}
+</script>
+<style>
+/* VOICE: warm, homey family recipe box
+   IDEA: a recipe card propped up by the stove
+   PICTURE: Tayler's own photo of the dish
+   COLOUR+TYPE: broth amber, herb green; Fraunces + Nunito Sans
+   LAYOUT: photo + title, ingredients, then big numbered steps */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Nunito+Sans:wght@400;700&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#fbf4ea,#1c140d);--card:light-dark(#fffdf9,#2a1e14);--ink:light-dark(#2b1d12,#f4e8da);--soft:light-dark(#7a5c45,#c9ad92);--broth:light-dark(#b5651d,#e59a52);--herb:light-dark(#2f6b3a,#7cc48a);--line:light-dark(#ead9c4,#3d2d1f)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Nunito Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+a{color:var(--herb)}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(20px,4vw,44px) max(5vw,16px)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>
+.back{font-size:15px;text-decoration:none;font-weight:700}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;padding-top:8px}
+.hero.noimg{grid-template-columns:1fr}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;box-shadow:0 18px 40px -18px rgba(60,30,10,.5)}
+h1{font-size:clamp(36px,6.5vw,60px);color:var(--broth)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:18px 0 0;list-style:none}
+.facts li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;white-space:nowrap}
+.facts b{color:var(--herb)}
+h2{font-size:28px;margin-bottom:12px}
+.box h3{font-size:15px;color:var(--soft);margin:14px 0 4px}
+.box h3:first-child{margin-top:0}
+.box ul{margin:0;padding-left:20px}.box li{padding:2px 0}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:14px}
+.steps li.step{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px}
+.steps li.step::before{content:counter(s);font:600 22px/1 Fraunces,Georgia,serif;color:var(--bg);background:var(--broth);width:40px;height:40px;border-radius:50%;display:grid;place-items:center}
+.steps li.sub{font-weight:700;color:var(--soft);margin-top:6px}
+.notes p{margin:0 0 8px}.notes p:last-child{margin:0}
+.empty{color:var(--soft)}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.hero img{aspect-ratio:1}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="back" href="../">← All recipes</a>
+  <div class="hero">
+    <img src="photo.jpg" alt="Salmon Pesto Pasta">
+    <div><h1>Salmon Pesto Pasta</h1><ul class="facts"><li><b>Prep</b> 10 min</li><li><b>Cook</b> 20 min</li><li><b>Makes</b> 4</li></ul></div>
+  </div>
+</header>
+<section class="wrap"><h2>Ingredients</h2><div class="box"><ul><li>8 ounces uncooked pasta</li><li>1 pound fresh salmon</li><li>Salt &amp; pepper (to taste)</li><li>1/4 teaspoon garlic powder</li><li>Flour (for dredging)</li><li>1 tablespoon olive oil</li><li>1 tablespoon butter</li><li>1/3 cup chicken broth or dry white wine</li><li>1/3 cup pesto ((click for my recipe or use your fav jarred variety))</li><li>1/4 cup heavy/whipping cream</li><li>1/2 teaspoon lemon juice (see note)</li><li>Freshly grated parmesan cheese (optional)</li></ul></div></section>
+<section class="wrap"><h2>Directions</h2><ol class="steps"><li class="step"><div>Boil a salted pot of water for your pasta and cook it al dente according to package directions.</div></li><li class="step"><div>Sprinkle the salmon with the garlic powder and some salt &amp; pepper. Coat it in flour on all sides.</div></li><li class="step"><div>In a skillet, heat the oil and butter over medium-high heat. Cook the salmon for about 3 minutes/side until lightly golden.</div></li><li class="step"><div>Take the pan off the heat. Remove the salmon to a plate and set aside. Pour the fat out of the skillet, but leave the nice browned bits that are stuck on the bottom of the pan (don&#x27;t wipe the pan out).</div></li><li class="step"><div>Add the chicken broth and pesto and return the pan to the burner. Cook for about 30 seconds while scraping up the brown bits from the bottom of the pan.</div></li><li class="step"><div>Add in the cream and lemon juice and let the sauce bubble for about a minute. Add the salmon back in and break it into pieces with your spoon. Reduce the heat and let it gently cook for another 3-5 minutes or so until the salmon is cooked through and the sauce thickens up a bit more.</div></li><li class="step"><div>Drain the pasta and toss it with the sauce. Serve immediately with freshly grated parmesan cheese if desired.</div></li></ol></section>
+
+</body>
+</html>
